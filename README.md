@@ -20,4 +20,4 @@ I build responsive, accessible web applications, from the database and REST APIs
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/nabila-anbari-dev) · nabilaanbari@gmail.com
+[LinkedIn](https://www.linkedin.com/in/nabila-anbari-dev)
